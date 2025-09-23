@@ -1,14 +1,14 @@
 import React from 'react';
-
+import './Footer.css'
 const Footer = () => {
-    return (
-        <div>
-         <footer >
-         React Course - Level 11 (session 1) 
-         <span>❤️</span>
-         </footer>  
-        </div>
-    );
-};
+  return (
+    <div>
+      <footer className="Walaa">
+    React Course - Level 1 (session 1)
+    <span>🧡</span>
+  </footer>  
+    </div>
+  );
+}
 
 export default Footer;
